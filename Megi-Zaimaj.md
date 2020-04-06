@@ -1,0 +1,2 @@
+Week 1
+This is when we just started our work with the project. Firstly, we began by opening a Whatsapp group with all the members. Twice a week we discussed thoroughly about ideas we could make our project about. I came up with the idea of bank appointments automation, especially since it is very relevant for the current time. 
