@@ -1,1 +1,3 @@
-week 1: In the first week, our group opened a group in whatsapp, in order to do the meetings, due to this situation. We gave our ideas and disscused about what kind of project to do. My idea was about a Fast Food business order app.
+Week 1 - March 26, 2020: In the first week, our group opened a group in whatsapp, in order to do the meetings, due to this situation. We gave our ideas and disscused about what kind of project to do. My idea was about a Fast Food business order app.
+
+Week 2 - April 2, 2020: During the second meeting, we discussed again about the purpose and the idea of the project. I gave ideas about what technologies we will use and who are going the users to be, since these were the main goals of the discussion.
