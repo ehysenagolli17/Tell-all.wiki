@@ -1,0 +1,1 @@
+week 1: In the first week, our group opened a group in whatsapp, in order to do the meetings, due to this situation. We gave our ideas and disscused about what kind of project to do. My idea was about a Fast Food business order app.
