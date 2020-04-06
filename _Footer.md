@@ -1,0 +1,1 @@
+**Week 2 April 2, 2020:** During the moderation of the meeting, I propose to reconcept the idea of the project. After the discussion I assigned new task to everyone in order to be more prepared in the next meeting. I also finished setting up github accounts and told everyone in the group how to properly use it and their logs. 
