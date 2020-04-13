@@ -1,3 +1,5 @@
 **WEEK 1 26.03:** This is when we just started our work with the project. Firstly, we began by opening a Whatsapp group with all the members. Twice a week we discussed thoroughly about ideas we could make our project about. I came up with the idea of bank appointments automation, especially since it is very relevant for the current time. 
 
 **WEEK 2 02.04:** After deciding the subject of our project, we continued discussing more about some important details. The idea we decided on was national transportation automation and this week we focused on the users of this program: the city hall, managers, administrators, economists, employees and clients. Besides that, we also worked on registering our work on our github accounts.
+
+WEEK 3 13.04: Again this week our focal point was the users of our work. Not only specifying which ones will they be, but also what characteristics they will have, what are their functions in the business, and how will we include them in our software. Personally I was also responsible for writing the assumptions of our app.
