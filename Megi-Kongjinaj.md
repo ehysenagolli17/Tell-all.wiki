@@ -1,3 +1,5 @@
 WEEK 1 March 26, 2020: The first thing we did, was opening a Whatsapp group. Second we picked a business that has some failures in its online program. Our choice is bus traveling from Tirana to other cities of Albania. Third we decided whether it had to be an application or a website. So, we decided a website.because not everyone knows how to use an application.
 
 WEEK 2 April 2, 2020: During our meeting on the second week, Edvinin assigned different tasks for all of us. I had to gather all the information needed to ensure a good project. My task is the first step of the creation of this project, because we need to know what we are dealing with.
+
+Week 3 April 9, 2020: First, we discussed about the users of our Software System. Regarding to fact that we decided since the last meeting about the users, this time we made sure to highlight their characteristics. Secondly, We discussed how they will be used and in what way, so they will be helpful for the system. We also talked about some new tasks we have regarding Github, mostly about our wiki pages.
