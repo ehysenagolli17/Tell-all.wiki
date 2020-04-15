@@ -2,4 +2,6 @@
 
 **WEEK 2 02.04:** After deciding the subject of our project, we continued discussing more about some important details. The idea we decided on was national transportation automation and this week we focused on the users of this program: the city hall, managers, administrators, economists, employees and clients. Besides that, we also worked on registering our work on our github accounts.
 
-WEEK 3 13.04: Again this week our focal point was the users of our work. Not only specifying which ones will they be, but also what characteristics they will have, what are their functions in the business, and how will we include them in our software. Personally I was also responsible for writing the assumptions of our app.
+**WEEK 3 09.04**: Again this week our focal point was the users of our work. Not only specifying which ones will they be, but also what characteristics they will have, what are their functions in the business, and how will we include them in our software. Personally I was also responsible for writing the assumptions of our app.
+
+**WEEK 4 16.04**: This week as a whole group we had to work on Requirements Specification and each of us drew a sketch. Besides these, we also took the time to discuss people we might contact in the future that work in the business we are building the software for, as well as talking about the work we will need to do in the upcoming weeks.
