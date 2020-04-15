@@ -3,3 +3,5 @@ Week 1 - March 26, 2020: In the first week, our group opened a group in whatsapp
 Week 2 - April 2, 2020: During the second meeting, we discussed again about the purpose and the idea of the project. I gave ideas about what technologies we will use and who are going the users to be, since these were the main goals of the discussion.
 
 Week 3 - April 9, 2020: In the third week, we discussed about the users that are going to use our system. Since the last time we decided who are they going to be, this time we paid attention to their characteristics and how are they going to use specifically our system. We also talked about Github, mostly about our wiki pages.
+
+Week 4 - April 14,2020: During this meeting, the discussion was about the Documentation we have to work on. We started with the first part, which is Requirements Specification. Decided by the leader, we completed different parts of it, and also talked about the client requirements, as well as sketches.
