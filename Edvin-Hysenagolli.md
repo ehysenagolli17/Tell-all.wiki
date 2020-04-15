@@ -1,3 +1,5 @@
+**Week 4 April 14, 2020:** This was an extra meet we had to do, so we could complete tasks we had properly and of course be prepared for next ones. I assigned to each member a part of Requirement Specification Document to complete, and myself I completed Part 1 about the description and purpose and the dependencies. I wrote the meeting report 4 and assigned some new tasks for the following week.
+
 **Week 3 April 9, 2020:** This was a very determinant week, as we discussed and decided our system's users and their characteristics. After the online meeting I wrote the meeting report, and assigned new tasks for everyone, I also found a new contact from the Municipality to ask and talk about the problem we want to solve. 
 
 **Week 2 April 2, 2020:** During the moderation of the meeting, I proposed to reconcept the idea of the project. After the discussion I assigned new task to everyone in order to be more prepared in the next meeting. I also finished setting up github accounts and told everyone in the group how to properly use it and their logs. 
