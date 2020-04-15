@@ -1,5 +1,7 @@
 **Welcome to the Tell-all wiki!**
 
+**Week 4 April 14, 2020:** In this meeting we discussed about the Documentation we have to work on, Requirements Specification first part, which is going to be a draft. Each member of the group completed part/parts that the leader assigned. We also talked about the client requirements, who was contact by us a few days ago. We discussed about sketches and assigned tasks to everyone for next week.
+
 **Week 3 April 9, 2020:** In this week we discussed about the users of our software system. We decided since the last meeting about the users, but this meeting we talked about their characteristics, how they will be used and in what way they will be helpful for the system. We also talked about some new tasks we have regarding Github, mostly about our wiki pages.
 
 **Week 2 April 2, 2020:** After the discussion with our professor about the idea of the project we decided to reconcept the project. During the meeting and after the discussion we assigned new tasks to everyone in order to be more prepared in the next meeting and be ready for any kind of information we need. We also finished setting up github accounts and everyone in the group should learn how to properly use it and their logs.
