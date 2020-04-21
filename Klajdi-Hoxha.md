@@ -1,3 +1,6 @@
+**Week.4 (14/04/2020)**
+During this week we had to an unscheduled meet during which we discussed about the Requirement Specification Document and the initial sketches that we had to make. After our tasks were assigned to us by our team leader, I worked on the part of the Requirement Specification Document that was assigned to me and I also worked on the sketches.
+
 **Week.3 (09/04/2020)**
 After deciding who our users will be during last week, this week we discussed more about the characteristics of each user.I also had to give some advice to a number of members regarding the creation of Wikis and overall usage of Github and was also involved in the research done during this week.
 
