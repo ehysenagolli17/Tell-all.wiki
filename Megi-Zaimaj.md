@@ -5,3 +5,5 @@
 **WEEK 3 09.04**: Again this week our focal point was the users of our work. Not only specifying which ones will they be, but also what characteristics they will have, what are their functions in the business, and how will we include them in our software. Personally I was also responsible for writing the assumptions of our app.
 
 **WEEK 4 16.04**: This week as a whole group we had to work on Requirements Specification and each of us drew a sketch. Besides these, we also took the time to discuss people we might contact in the future that work in the business we are building the software for, as well as talking about the work we will need to do in the upcoming weeks.
+
+**WEEK 5 23.04**: For this week I had to finalize my sketches, which were about the economist account. After that, just like the other members, I filled the Requirements table with 8 specifications related to my sketches. So basically what the economist's account consists of, his responsibilities, duties and elements he can access and control.
