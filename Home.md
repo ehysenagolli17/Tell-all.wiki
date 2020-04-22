@@ -1,5 +1,10 @@
 **Welcome to the Tell-all wiki!**
 
+**Week 5 April 21, 2020:** During this week we decided to work on the second draft of the Requirements Specification, which include Functional and Non-functional Requirements. 
+Each member of the group will complete a specific part and we will ask one another for anything we have questions. In the meeting report there are more details how we have divide the work.
+About the sketches we thought that the ones that we have till now are a draft and are going to be upload as pdf document. 
+
+
 **Week 4 April 14, 2020:** In this meeting we discussed about the Documentation we have to work on, Requirements Specification first part, which is going to be a draft. Each member of the group completed part/parts that the leader assigned. We also talked about the client requirements, who was contact by us a few days ago. We discussed about sketches and assigned tasks to everyone for next week.
 
 **Week 3 April 9, 2020:** In this week we discussed about the users of our software system. We decided since the last meeting about the users, but this meeting we talked about their characteristics, how they will be used and in what way they will be helpful for the system. We also talked about some new tasks we have regarding Github, mostly about our wiki pages.
