@@ -1,6 +1,6 @@
 **Welcome to the Tell-all wiki!**
 
-**Week 6 April 29, 2020:** This week was about the other part of the document we have to finish, called User Scenarios and Use Cases. During the meeting we discuss how to work on this part of project. We divided it into 3 parts, User Scenarios, User Scenarios Extended and Use Cases. We shared a word office document online so it would be less difficult to work.
+**Week 6 April 29, 2020:** This week was about the other part of the document we have to finish, called User Scenarios and Use Cases. During the meeting we discuss how to work on this part of project. We divided it into 3 parts, User Scenarios, User Scenarios Extended and Use Cases. We shared a word office document online so it would be less difficult to work. Each member work a specific part of the work.
 
 **Week 5 April 21, 2020:** During this week we decided to work on the second draft of the Requirements Specification, which include Functional and Non-functional Requirements. 
 Each member of the group will complete a specific part and we will ask one another for anything we have questions. In the meeting report there are more details how we have divide the work.
