@@ -1,3 +1,9 @@
+**Week.6 (29/04/2020)**
+During this week we had to work on the forth part of the Requirements Specification document, the user scenarios and the use cases. I initially did some research on the work submitted by the groups of the last year in order to get a better understanding on what I was going to work on and the structure of the work I was assigned. After that I finished my assigned work on this document and started working on my Wiki. 
+
+**Week.5 (21/04/2020)**
+During the fifth week after a meeting with the group I was assigned to continue working and finish the Requirements Specification document. More specifically I was assigned to work on user interface, usability and performance requirements.
+
 **Week.4 (14/04/2020)**
 During this week we had to an unscheduled meet during which we discussed about the Requirement Specification Document and the initial sketches that we had to make. After our tasks were assigned to us by our team leader, I worked on the part of the Requirement Specification Document that was assigned to me and I also worked on the sketches.
 
