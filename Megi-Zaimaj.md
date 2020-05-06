@@ -1,3 +1,5 @@
+**WEEK 7 07.05**: This week we had to work on our diagrams. We used the diagram.net website to draw them and then saved them as both .png and .xml files. Again, the diagram I drew is related to the economist and the actions they can take when accessing our software.
+
 **WEEK 6 30.04**: What we each had to do this week were the User Scenarios. I again made them according to my economist sketches and requirements, adjusting them for this week`s task. Firstly, I completed my rows on the User Scenarios table along with descriptions, then extended each scenario with every action the economist takes. Lastly, I created a Case table for every scenario I mentioned.
 
 **WEEK 5 23.04**: For this week I had to finalize my sketches, which were about the economist account. After that, just like the other members, I filled the Requirements table with 8 specifications related to my sketches. So basically what the economist's account consists of, his responsibilities, duties and elements he can access and control.
