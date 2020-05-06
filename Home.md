@@ -1,5 +1,7 @@
 **Welcome to the Tell-all wiki!**
 
+**Week 7 May 06, 2020:**This week we continued our discussion about the Documentation we have to work and finish the user scenarios and use cases. This week we have to start with UML Diagrams. We also talked how we are going to divide the work and how all the diagrams will be organized and where we are going to work.
+
 **Week 6 April 29, 2020:** This week was about the other part of the document we have to finish, called User Scenarios and Use Cases. During the meeting we discuss how to work on this part of project. We divided it into 3 parts, User Scenarios, User Scenarios Extended and Use Cases. We shared a word office document online so it would be less difficult to work. Each member work a specific part of the work.
 
 **Week 5 April 21, 2020:** During this week we decided to work on the second draft of the Requirements Specification, which include Functional and Non-functional Requirements. 
