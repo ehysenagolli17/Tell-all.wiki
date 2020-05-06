@@ -8,4 +8,6 @@ Week 4 - April 14, 2020: During this meeting, the discussion was about the Docum
 
 Week 5 - April 23,2020: Firstly, during the fifth week, i finished the sketches. I had to do the design of our software for the guests(clients). After this, i also worked on the Requirements table. I did 9 of them, about the clients and some other details. 
 
-Week 6 - April 30, 2020: During this week we had to work with another part of the document, User Scenarios and Use Cases. I did seven of scenarios, made their description and also I did the User Scenario Extended part, as the team leader guided us. I did them about the guest user. After that, I completed a Case table for each of these scenarios. 
+Week 6 - April 30, 2020: During this week we had to work with another part of the document, User Scenarios and Use Cases. I did seven of scenarios, made their description and also I did the User Scenario Extended part, as the team leader guided us. I did them about the guest user. After that, I completed a Case table for each of these scenarios.
+
+Week 7 - May 6, 2020: During this week, we had to work with URL Diagrams. We disscused how we are going to divide the actors of our website. Same as the other weeks, i chose for the client's part and made the diagrams about them.
