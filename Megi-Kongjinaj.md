@@ -9,3 +9,5 @@ Week 4 April 14, 2020: First, Edvini assigned us some tasks. I took care of the 
 Week 5 April 21, 2020: This week was the second part of the tasks we started last week. We as a group continue to complete and work on Requirements Specification. I worked on some of the Functional Requirements I was assigned. I worked with the Main Manager requirements, because I did the sketches of the Main Manager as well.
 
 Week 6 April 29, 2020: This week was about the other part of the document we have to finish, called User Scenarios and Use Cases. Edvini separated it into parts and assigned seven scenarios to each of us. I took care of the Main Manager parts and explained them in details. How it is related to the admin and what it is able to do. 
+
+Week 7 May 06, 2020: This week we worked with the UML diagrams.We also talked how we are going to divide the work and how all the diagrams will be organized and where we are going to work. So, Edvini divided our tasks and I had to do the manager and admin diagrams. I made sure to explain everything in details using the diagrams.
