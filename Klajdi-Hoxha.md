@@ -1,3 +1,7 @@
+**Week.7 (06/05/2020)**
+During this week our group had a brief discussion about user scenarios and use cases and then we started working
+on the UML Diagrams. Since this was the first time I worked on diagrams, I decided to do some research first and then I started working on my part. To do the diagrams I used an online application called draw.io.
+ 
 **Week.6 (29/04/2020)**
 During this week we had to work on the forth part of the Requirements Specification document, the user scenarios and the use cases. I initially did some research on the work submitted by the groups of the last year in order to get a better understanding on what I was going to work on and the structure of the work I was assigned. After that I finished my assigned work on this document and started working on my Wiki. 
 
