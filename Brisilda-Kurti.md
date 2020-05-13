@@ -10,4 +10,6 @@ Week 5 - April 23,2020: Firstly, during the fifth week, i finished the sketches.
 
 Week 6 - April 30, 2020: During this week we had to work with another part of the document, User Scenarios and Use Cases. I did seven of scenarios, made their description and also I did the User Scenario Extended part, as the team leader guided us. I did them about the guest user. After that, I completed a Case table for each of these scenarios.
 
-Week 7 - May 6, 2020: During this week, we had to work with URL Diagrams. We disscused how we are going to divide the actors of our website. Same as the other weeks, i chose for the client's part and made the diagrams about them.
+Week 7 - May 6, 2020: During this week, we had to work with URL Diagrams. We discussed how we are going to divide the actors of our website. Same as the other weeks, i chose for the client's part and made the diagrams about them.
+
+Week 8 - May 13, 2020: During this week we had to work with Activity Diagrams. As always, i did the guest part, and for doing these diagrams, i was based at the Use Cases i did in the previous weeks, but also the projects of the last year helped me. 
