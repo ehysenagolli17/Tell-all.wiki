@@ -1,3 +1,5 @@
+**WEEK 8 14.05**: This time we were occupied with the other part of the diagrams, again through diagram.net to draw them and save as .png and .xml files just like last week. Just like before, my part had to do with the economist page and my diagrams were based on week 6`s user cases
+
 **WEEK 7 07.05**: This week we had to work on our diagrams. We used the diagram.net website to draw them and then saved them as both .png and .xml files. Again, the diagram I drew is related to the economist and the actions they can take when accessing our software.
 
 **WEEK 6 30.04**: What we each had to do this week were the User Scenarios. I again made them according to my economist sketches and requirements, adjusting them for this week`s task. Firstly, I completed my rows on the User Scenarios table along with descriptions, then extended each scenario with every action the economist takes. Lastly, I created a Case table for every scenario I mentioned.
