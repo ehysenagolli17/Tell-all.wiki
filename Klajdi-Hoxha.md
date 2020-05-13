@@ -1,3 +1,6 @@
+**Week.8 (13/05/2020)**
+During this week I worked on the activity diagrams. The diagrams were made based on the Use Cases table in the Requirements Specification document. I was responsible about the diagrams related with the employees. I worked once again with draw.io to make all the diagrams.
+
 **Week.7 (06/05/2020)**
 During this week our group had a brief discussion about user scenarios and use cases and then we started working
 on the UML Diagrams. Since this was the first time I worked on diagrams, I decided to do some research first and then I started working on my part. To do the diagrams I used an online application called draw.io.
