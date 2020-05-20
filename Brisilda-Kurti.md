@@ -13,3 +13,5 @@ Week 6 - April 30, 2020: During this week we had to work with another part of th
 Week 7 - May 6, 2020: During this week, we had to work with URL Diagrams. We discussed how we are going to divide the actors of our website. Same as the other weeks, i chose for the client's part and made the diagrams about them.
 
 Week 8 - May 13, 2020: During this week we had to work with Activity Diagrams. As always, i did the guest part, and for doing these diagrams, i was based at the Use Cases i did in the previous weeks, but also the projects of the last year helped me. 
+
+Week 9 - May 20, 2020: This week, we worked almost everyday, with the diagrams. We did the state, sequence and collaboration diagrams. Each of us worked on them based on  the users we did during the previous weeks, so i made them about the guest part. The program i used for making the diagrams was draw.io. 
