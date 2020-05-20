@@ -1,3 +1,5 @@
+**Week 9 May 20, 2020:** This week we continued working on diagrams, I have worked almost everyday with all the member of the group. We worked on state diagrams, sequence and collaboration diagrams, and we finished all of them. I have worked for all these diagrams related to what I have worked before and I assigned tasks for the group members of course related to what everyone have covered until now. For ER diagrams we used erdplus.com and we want to finish it as soon as possible. I completed meeting report and wrote home wiki.
+
 **Week 8 May 13, 2020:** As the last week, we have worked on diagrams. This week we worked on activity diagrams. During the moderation of the meeting I divided the work. I worked on draw.io and saved the files as png and xml. Our work was based in Use Cases. I wrote the meeting report and assign new tasks for each member for next week, which is going to be busier.
 
 **Week 7 May 06, 2020:** This week we continued our discussion about the Documentation we have to work and finish the user scenarios and use cases. This week we have to start with UML Diagrams. I made the meeting report and work on my diagrams.
