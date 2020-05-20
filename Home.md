@@ -1,5 +1,7 @@
 **Welcome to the Tell-all wiki!**
 
+**Week 9 May 20, 2020:** This week we continued working on diagrams, we have worked almost everyday as a whole group. After the meeting we worked on state diagrams, sequence and collaboration diagrams, and we finished all of them. We have worked for all these diagrams related to what have worked before. For ER diagrams we used erdplus.com and we want to finish it as soon as possible. We also talked about some new diagrams and the questions we have to ask professor in Lab session.
+
 **Week 8 May 13, 2020:** As the last week, we have worked on diagrams. This week we worked on activity diagrams. During the meeting we discussed on what each member will work. Each member have worked mostly with the parts they have covered in previous weeks. We worked on draw.io and saved the files as png and xml. Our work was based in Use Cases. We also talked about some new tasks, like state diagrams and DFD. 
 
 **Week 7 May 06, 2020:** This week we continued our discussion about the Documentation we have to work and finish the user scenarios and use cases. This week we have to start with UML Diagrams. We also talked how we are going to divide the work and how all the diagrams will be organized and where we are going to work.
