@@ -1,3 +1,6 @@
+**Week.9 (20/05/2020)**
+During this week I continued working on the diagrams. More specifically, I worked on the collaboration diagrams. Like the week before, I was once again responsible about the diagrams related with the employees. 
+
 **Week.8 (13/05/2020)**
 During this week I worked on the activity diagrams. The diagrams were made based on the Use Cases table in the Requirements Specification document. I was responsible about the diagrams related with the employees. I worked once again with draw.io to make all the diagrams.
 
