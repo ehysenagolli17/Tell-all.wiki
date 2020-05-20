@@ -1,4 +1,4 @@
-WEEK 9 21.05: Continuing on with the diagrams, this week we worked almost everyday with finishing the state, sequence and collaboration diagrams. No exception this week again, all my work was related to the economist paste. Diagram.net was the site used to draw these diagrams this time as well. 
+**WEEK 9 21.05**: Continuing on with the diagrams, this week we worked almost everyday with finishing the state, sequence and collaboration diagrams. No exception this week again, all my work was related to the economist paste. Diagram.net was the site used to draw these diagrams this time as well. 
 
 **WEEK 8 14.05**: This time we were occupied with the other part of the diagrams, again through diagram.net to draw them and save as .png and .xml files just like last week. Just like before, my part had to do with the economist page and my diagrams were based on week 6`s user cases
 
