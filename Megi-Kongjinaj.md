@@ -13,3 +13,5 @@ Week 6 April 29, 2020: This week was about the other part of the document we hav
 Week 7 May 06, 2020: This week we worked with the UML diagrams.We also talked how we are going to divide the work and how all the diagrams will be organized and where we are going to work. So, Edvini divided our tasks and I had to do the manager and admin diagrams. I made sure to explain everything in details using the diagrams.
 
 Week 8 May 13, 2020: This week we worked on activity diagrams. During the meeting we decided, what each of us had to do. I have worked with the same users I did previous weeks.I worked on draw.io and saved the files as png and xml. My work was based in Use Cases. We also talked about some new tasks, like state diagrams and DFD.
+
+Week 9 May 20, 2020: I have been working everyday to achieve the wanted diagrams. After the meeting, Edvini told us what we should do by the end of the week. I worked on state diagrams, sequence and collaboration diagrams, and I finished all of them. I have worked for all these diagrams related to what have worked before. 
