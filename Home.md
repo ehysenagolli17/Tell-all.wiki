@@ -1,5 +1,7 @@
 **Welcome to the Tell-all wiki!**
 
+**Week 10 May 27, 2020:** This week, as the previous weeks we continued working on last diagrams of behaviour diagrams, which are Data Flow Diagram and ER Diagram. We tried to worked and discussed at the same time so our work could be more efficient. We have also worked in other diagrams in order to redo the diagrams and to make them right. Since this is the last week before we submit the work done until now, we have focus all our energy to continue redoing and bring out the best product that is possible. We assigned some new tasks, which include the personal submission as well. 
+
 **Week 9 May 20, 2020:** This week we continued working on diagrams, we have worked almost everyday as a whole group. After the meeting we worked on state diagrams, sequence and collaboration diagrams, and we finished all of them. We have worked for all these diagrams related to what have worked before. For ER diagrams we used erdplus.com and we want to finish it as soon as possible. We also talked about some new diagrams and the questions we have to ask professor in Lab session.
 
 **Week 8 May 13, 2020:** As the last week, we have worked on diagrams. This week we worked on activity diagrams. During the meeting we discussed on what each member will work. Each member have worked mostly with the parts they have covered in previous weeks. We worked on draw.io and saved the files as png and xml. Our work was based in Use Cases. We also talked about some new tasks, like state diagrams and DFD. 
