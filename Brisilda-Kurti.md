@@ -15,3 +15,5 @@ Week 7 - May 6, 2020: During this week, we had to work with URL Diagrams. We dis
 Week 8 - May 13, 2020: During this week we had to work with Activity Diagrams. As always, i did the guest part, and for doing these diagrams, i was based at the Use Cases i did in the previous weeks, but also the projects of the last year helped me. 
 
 Week 9 - May 20, 2020: This week, we worked almost everyday, with the diagrams. We did the state, sequence and collaboration diagrams. Each of us worked on them based on  the users we did during the previous weeks, so i made them about the guest part. The program i used for making the diagrams was draw.io. 
+
+Week 10 - May 27, 2020: During this week we had to discuss and work together for the behavior diagrams, Data Flow Diagram and ER Diagram. Also, since this was the last week before the submission of our work, we paid attention on redoing the diagrams that we hadn't done right, based on what the professor guided us. 
