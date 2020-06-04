@@ -1,3 +1,6 @@
+**Week.10 (27/05/2020)**
+During this week I worked on the Data Flow diagrams and ER diagrams. After finishing that, I went through all the work I had done so far and fixed every mistake I could find since we only have one week left until we submit our work. I also started working on my Personal Submission.
+
 **Week.9 (20/05/2020)**
 During this week I continued working on the diagrams. More specifically, I worked on the collaboration diagrams. Like the week before, I was once again responsible about the diagrams related with the employees. 
 
