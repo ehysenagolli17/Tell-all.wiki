@@ -1,5 +1,7 @@
 **Welcome to the Tell-all wiki!**
 
+**Week 12 June 10, 2020:** This week we continued with structure diagrams, we needed to finish last week diagrams, and to start working on component diagram and deployment diagram. Except our actual work we are on the last weeks, so we are reviewing most of our previous diagrams. 
+
 **Week 11 June 03, 2020:** This week was very intense, we had to submit Midterm Assignment, which was the work we had done until now. Anyway we work to complete all our tasks and to deliver our document and personal submission in time. We work on some previous work and last tasks we had that was Data Flow Diagrams. After the assignment we start our work on structural diagrams. This task was assigned after the meeting we had. And we started our work for Class diagram and Object diagram. 
 
 **Week 10 May 27, 2020:** This week, as the previous weeks we continued working on last diagrams of behaviour diagrams, which are Data Flow Diagram and ER Diagram. We tried to work and discuss at the same time so our work could be more efficient. We have also worked in other diagrams in order to redo the diagrams and to make them right. Since this is the last week before we submit the work done until now, we have focus all our energy to continue redoing and bring out the best product that is possible. We assigned some new tasks, which include the personal submission as well. 
