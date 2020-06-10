@@ -1,4 +1,9 @@
-**WEEK 9 28.05**: This week as a group we had to finish the midterm part of the project which were the ER and DFD diagrams. Personally, I had the job of the DFD 1 diagram, this time not just for the economist, but for the whole project. Again, the website I used for the task is the diagram.net site.
+
+**WEEK 12 11.06**:For this week I focused mainly on looking back on my past work, seeing if there are things missing or anything I need to fix. Besides that, as a group we started discussing structure, component and deployment diagrams and we are going to build them in the upcoming, which is one of the last ones for the project.
+
+**WEEK 11 04.06**: On Sunday of this week we handed in our midterm assignments. I personally finished the DFD 1 diagram that I started last week, and after that filled my Personal Submission with all the work I had done up until this week. 
+
+**WEEK 10 28.05**: This week as a group we had to finish the midterm part of the project which were the ER and DFD diagrams. Personally, I had the job of the DFD 1 diagram, this time not just for the economist, but for the whole project. Again, the website I used for the task is the diagram.net site.
 
 **WEEK 9 21.05**: Continuing on with the diagrams, this week we worked almost everyday with finishing the state, sequence and collaboration diagrams. No exception this week again, all my work was related to the economist paste. Diagram.net was the site used to draw these diagrams this time as well. 
 
