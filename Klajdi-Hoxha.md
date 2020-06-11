@@ -1,3 +1,10 @@
+**Week.11 (10/06/2020)**
+During this week I continued working with the structured diagrams that we had already started and than I focused more on improving some of the work I have done so far.
+
+
+**Week.11 (03/06/2020)**
+During this week I finished my Personal Submission that I had started working on since last week and than I delivered it. After than I started working again on some documents I had already worked on and tried my best to make any improvements since the Midterm Assignment is going to be delivered this week.
+
 **Week.10 (27/05/2020)**
 During this week I worked on the Data Flow diagrams and ER diagrams. After finishing that, I went through all the work I had done so far and fixed every mistake I could find since we only have one week left until we submit our work. I also started working on my Personal Submission.
 
