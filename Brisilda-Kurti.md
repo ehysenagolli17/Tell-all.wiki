@@ -19,3 +19,5 @@ Week 9 - May 20, 2020: This week, we worked almost everyday, with the diagrams. 
 Week 10 - May 27, 2020: During this week we had to discuss and work together for the behavior diagrams, Data Flow Diagram and ER Diagram. Also, since this was the last week before the submission of our work, we paid attention on redoing the diagrams that we hadn't done right, based on what the professor guided us. 
 
 Week 11 - June 03, 2020: During this week we had to submit the Midterm Assignment, the work we had done until now. We finished most of the tasks we had, in order to submit the document and our personal submissions on time. Next are structural diagrams, class diagram and object diagram.
+
+Week 12 - June 10, 2020: During this week, we had to finish the last week diagrams, structure diagrams and than we had to start working on component diagram and deployment diagram. At the same time, we are reviewing the previous diagrams, to make any needed change, since these are the last weeks of our project.
